@@ -1,0 +1,18 @@
+{
+  "exports": [
+    {
+      "aliases": [
+        "vocab_lab",
+        "vocab_lab_assistant"
+      ],
+      "front_man": "vocab_lab_assistant",
+      "network": "vocab_lab",
+      "url": "vocab_lab"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "protocol": "nsdeploy-link/v1"
+}
