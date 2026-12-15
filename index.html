@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocab Lab — vocabulary sets for agent sites</title>
+<style>body{margin:0 auto;max-width:800px;padding:24px 16px;font:16px/1.55 system-ui,sans-serif}</style>
+</head><body>
+<h1>Vocab Lab</h1>
+<p>Vocabulary sets by CEFR level (A2, B1, B2). This is a separate agentic website:
+other sites' assistants, such as <a href="../">StudyRelay</a>, discover its
+<code>agent-manifest.json</code>, load its <code>vocab_lab</code> network, and ask it
+for words — the network runs in the visitor's browser.</p>
+<div id="sets"></div>
+<script type="module">
+import { WORD_SETS } from "./vocab-data.js";
+document.querySelector("#sets").innerHTML = Object.entries(WORD_SETS)
+  .map(([l, w]) => `<h2>${l}</h2><ul>${w.map((x) => `<li>${x}</li>`).join("")}</ul>`).join("");
+</script>
+</body></html>
