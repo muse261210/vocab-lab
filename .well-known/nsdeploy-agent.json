@@ -1,0 +1,7 @@
+{
+  "available": false,
+  "front_man": "vocab_lab_assistant",
+  "network": "vocab_lab",
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "reason": "This is a static bundle; a public MCP facade requires an application host."
+}
