@@ -9,7 +9,7 @@ export const registerActions = (actions) => {
     effect: "read",
     availability: "bridge",
     callerOrigins: ["*"],
-    inputSchema: { type: "object", properties: { request: { type: "string" } }, additionalProperties: true },
+    inputSchema: { type: "object", properties: { request: { type: "string" } }, additionalProperties: false },
     execute: (args = {}) => wordSet(args.request || ""),
   });
 };
